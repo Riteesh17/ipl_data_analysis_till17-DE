@@ -1,0 +1,498 @@
+player_sk,player_id,player_name,dob,batting_hand,bowling_skill,country_name,batting_style
+0,1,sc ganguly,null,Left-hand bat,Right-arm medium,India,Right-Handed
+1,2,bb mccullum,null,Right-hand bat,Right-arm medium,New Zealand,Right-Handed
+2,3,rt ponting,null,Right-hand bat,Right-arm medium,Australia,Right-Handed
+3,4,dj hussey,null,Right-hand bat,Right-arm offbreak,Australia,Right-Handed
+4,5,mohammad hafeez,null,Right-hand bat,Right-arm offbreak,Pakistan,Right-Handed
+5,6,r dravid,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+6,7,w jaffer,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+7,8,v kohli,null,Right-hand bat,Right-arm medium,India,Right-Handed
+8,9,jh kallis,null,Right-hand bat,Right-arm fast-medium,South Africa,Right-Handed
+9,10,cl white,null,Right-hand bat,Legbreak googly,Australia,Right-Handed
+10,11,mv boucher,null,Right-hand bat,Right-arm medium,South Africa,Right-Handed
+11,12,b akhil,null,Right-hand bat,Right-arm medium-fast,India,Right-Handed
+12,13,aa noffke,null,Right-hand bat,Right-arm fast-medium,Australia,Right-Handed
+13,14,p kumar,null,Right-hand bat,Right-arm medium,India,Right-Handed
+14,15,z khan,null,Right-hand bat,Left-arm fast-medium,India,Right-Handed
+15,16,sb joshi,null,Left-hand bat,Slow left-arm orthodox,India,Right-Handed
+16,17,pa patel,null,Left-hand bat,N/A,India,Right-Handed
+17,18,ml hayden,null,Left-hand bat,Right-arm medium,Australia,Right-Handed
+18,19,mek hussey,null,Left-hand bat,Right-arm medium,Australia,Right-Handed
+19,20,ms dhoni,null,Right-hand bat,Right-arm medium,India,Right-Handed
+20,21,sk raina,null,Left-hand bat,Right-arm offbreak,India,Right-Handed
+21,22,jdp oram,null,Left-hand bat,Right-arm fast-medium,New Zealand,Right-Handed
+22,23,s badrinath,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+23,24,k goel,null,Left-hand bat,Right-arm offbreak,India,Right-Handed
+24,25,jr hopes,null,Right-hand bat,Right-arm medium,Australia,Right-Handed
+25,26,kc sangakkara,null,Left-hand bat,Right-arm offbreak,Sri Lanka,Right-Handed
+26,27,yuvraj singh,null,Left-hand bat,Slow left-arm orthodox,India,Right-Handed
+27,28,sm katich,null,Left-hand bat,Slow left-arm chinaman,Australia,Right-Handed
+28,29,ik pathan,null,Left-hand bat,Left-arm medium-fast,India,Right-Handed
+29,30,t kohli,null,Right-hand bat,Right-arm medium,India,Right-Handed
+30,31,yk pathan,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+31,32,sr watson,null,Right-hand bat,Right-arm fast-medium,Australia,Right-Handed
+32,33,m kaif,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+33,34,ds lehmann,null,Left-hand bat,Slow left-arm orthodox,Australia,Right-Handed
+34,35,ra jadeja,null,Left-hand bat,Slow left-arm orthodox,India,Right-Handed
+35,36,m rawat,null,Right-hand bat,N/A,India,Right-Handed
+36,37,d salunkhe,null,Right-hand bat,Legbreak,India,Right-Handed
+37,38,sk warne,null,Right-hand bat,Legbreak googly,Australia,Right-Handed
+38,39,sk trivedi,null,Right-hand bat,Right-arm medium,India,Right-Handed
+39,40,g gambhir,null,Left-hand bat,Legbreak,India,Right-Handed
+40,41,v sehwag,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+41,42,s dhawan,null,Left-hand bat,Right-arm offbreak,India,Right-Handed
+42,43,l ronchi,null,Right-hand bat,N/A,Australia,Right-Handed
+43,44,st jayasuriya,null,Left-hand bat,Slow left-arm orthodox,Sri Lanka,Right-Handed
+44,45,dj thornely,null,Right-hand bat,Right-arm medium,Australia,Right-Handed
+45,46,rv uthappa,null,Right-hand bat,Right-arm medium,India,Right-Handed
+46,47,pr shah,null,Right-hand bat,N/A,India,Right-Handed
+47,48,am nayar,null,Left-hand bat,Right-arm medium,India,Right-Handed
+48,49,sm pollock,null,Right-hand bat,Right-arm fast-medium,South Africa,Right-Handed
+49,50,harbhajan singh,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+50,51,s chanderpaul,null,Left-hand bat,Legbreak,West Indies,Right-Handed
+51,52,lrpl taylor,null,Right-hand bat,Right-arm offbreak,New Zealand,Right-Handed
+52,53,ac gilchrist,null,Left-hand bat,Right-arm offbreak,Australia,Right-Handed
+53,54,y venugopal rao,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+54,55,vvs laxman,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+55,56,a symonds,null,Right-hand bat,Right-arm offbreak,Australia,Right-Handed
+56,57,rg sharma,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+57,58,sb styris,null,Right-hand bat,Right-arm medium,New Zealand,Right-Handed
+58,59,sb bangar,null,Right-hand bat,Right-arm medium-fast,India,Right-Handed
+59,60,wpujc vaas,null,Left-hand bat,Left-arm fast-medium,Sri Lanka,Right-Handed
+60,61,rp singh,null,Right-hand bat,Left-arm fast-medium,India,Right-Handed
+61,62,wp saha,null,Right-hand bat,N/A,India,Right-Handed
+62,63,lr shukla,null,Right-hand bat,Right-arm medium,India,Right-Handed
+63,64,dpmd jayawardene,null,Right-hand bat,Right-arm medium,Sri Lanka,Right-Handed
+64,65,s sohal,null,Right-hand bat,Legbreak,India,Right-Handed
+65,66,b lee,null,Right-hand bat,Right-arm fast,Australia,Right-Handed
+66,67,pp chawla,null,Left-hand bat,Legbreak,India,Right-Handed
+67,68,wa mota,null,Right-hand bat,Right-arm medium,India,Right-Handed
+68,69,kamran akmal,null,Right-hand bat,N/A,Pakistan,Right-Handed
+69,70,shahid afridi,null,Right-hand bat,Legbreak googly,Pakistan,Right-Handed
+70,71,dj bravo,null,Right-hand bat,Right-arm medium-fast,West Indies,Right-Handed
+71,72,ma khote,null,Right-hand bat,Right-arm medium,India,Right-Handed
+72,73,a nehra,null,Right-hand bat,Left-arm medium-fast,India,Right-Handed
+73,74,gc smith,null,Left-hand bat,Right-arm offbreak,South Africa,Right-Handed
+74,75,pankaj singh,null,Right-hand bat,Right-arm medium-fast,India,Right-Handed
+75,76,rr sarwan,null,Right-hand bat,Legbreak,West Indies,Right-Handed
+76,77,s sreesanth,null,Right-hand bat,Right-arm fast-medium,India,Right-Handed
+77,78,vrv singh,null,Right-hand bat,Right-arm medium-fast,India,Right-Handed
+78,79,ss tiwary,null,Left-hand bat,N/A,India,Right-Handed
+79,80,ds kulkarni,null,Right-hand bat,Right-arm medium,India,Right-Handed
+80,81,r vinay kumar,null,Right-hand bat,Right-arm medium,India,Right-Handed
+81,82,ab agarkar,null,Right-hand bat,Right-arm fast,India,Right-Handed
+82,83,m kartik,null,Left-hand bat,Slow left-arm orthodox,India,Right-Handed
+83,84,i sharma,null,Right-hand bat,Right-arm fast-medium,India,Right-Handed
+84,85,am rahane,null,Right-hand bat,Right-arm medium,India,Right-Handed
+85,86,shoaib malik,null,Right-hand bat,Right-arm offbreak,Pakistan,Right-Handed
+86,87,mk tiwary,null,Right-hand bat,Legbreak googly,India,Right-Handed
+87,88,kd karthik,null,Right-hand bat,N/A,India,Right-Handed
+88,89,r bhatia,null,Right-hand bat,Right-arm medium-fast,India,Right-Handed
+89,90,mf maharoof,null,Right-hand bat,Right-arm fast-medium,India,Right-Handed
+90,91,vy mahesh,null,Right-hand bat,Right-arm medium-fast,India,Right-Handed
+91,92,tm srivastava,null,Left-hand bat,Right-arm medium,India,Right-Handed
+92,93,b chipli,null,Right-hand bat,Right-arm medium,India,Right-Handed
+93,94,dw steyn,null,Right-hand bat,Right-arm fast,South Africa,Right-Handed
+94,95,db das,null,Right-hand bat,Legbreak googly,India,Right-Handed
+95,96,mk pandey,null,Right-hand bat,Right-arm medium,India,Right-Handed
+96,97,hh gibbs,null,Right-hand bat,Right-arm bowler,South Africa,Right-Handed
+97,98,dnt zoysa,null,Left-hand bat,Left-arm fast-medium,Sri Lanka,Right-Handed
+98,99,d kalyankrishna,null,Right-hand bat,Right-arm medium-fast,India,Right-Handed
+99,100,se marsh,null,Left-hand bat,Slow left-arm orthodox,Australia,Right-Handed
+100,101,sa asnodkar,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+101,102,sohail tanvir,null,Left-hand bat,Left-arm medium-fast,Pakistan,Right-Handed
+102,103,salman butt,null,Left-hand bat,Right-arm offbreak,Pakistan,Right-Handed
+103,104,bj hodge,null,Right-hand bat,Right-arm offbreak,Australia,Right-Handed
+104,105,umar gul,null,Right-hand bat,Right-arm fast-medium,Pakistan,Right-Handed
+105,106,ab dinda,null,Right-hand bat,Right-arm medium-fast,India,Right-Handed
+106,107,sp fleming,null,Left-hand bat,N/A,New Zealand,Right-Handed
+107,108,s vidyut,null,Left-hand bat,Slow left-arm orthodox,India,Right-Handed
+108,109,ja morkel,null,Left-hand bat,Right-arm medium-fast,South Africa,Right-Handed
+109,110,ab de villiers,null,Right-hand bat,Right-arm medium,South Africa,Right-Handed
+110,111,lpc silva,null,Right-hand bat,Legbreak,Sri Lanka,Right-Handed
+111,112,db ravi teja,null,Right-hand bat,Legbreak googly,India,Right-Handed
+112,113,misbahulhaq,null,Right-hand bat,Legbreak,Pakistan,Right-Handed
+113,114,yv takawale,null,Right-hand bat,N/A,India,Right-Handed
+114,115,rr raje,null,Right-hand bat,Right-arm fast-medium,India,Right-Handed
+115,116,pj sangwan,null,Right-hand bat,Left-arm medium,India,Right-Handed
+116,117,mohammad asif,null,Left-hand bat,Right-arm fast-medium,Pakistan,Right-Handed
+117,118,gd mcgrath,null,Right-hand bat,Right-arm fast-medium,Australia,Right-Handed
+118,119,joginder sharma,null,Right-hand bat,Right-arm fast-medium,India,Right-Handed
+119,120,ms gony,null,Right-hand bat,Right-arm medium,India,Right-Handed
+120,121,m muralitharan,null,Right-hand bat,Right-arm offbreak,Sri Lanka,Right-Handed
+121,122,m ntini,null,Right-hand bat,Right-arm fast,South Africa,Right-Handed
+122,123,dt patil,null,Right-hand bat,N/A,India,Right-Handed
+123,124,a kumble,null,Right-hand bat,Legbreak googly,India,Right-Handed
+124,125,s anirudha,null,Right-hand bat,N/A,India,Right-Handed
+125,126,mm patel,null,Right-hand bat,Right-arm medium-fast,India,Right-Handed
+126,127,ck kapugedera,null,Right-hand bat,Right-arm medium,Sri Lanka,Right-Handed
+127,128,a chopra,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+128,129,t taibu,null,Right-hand bat,Right-arm medium,Zimbabwea,Right-Handed
+129,130,j arunkumar,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+130,131,pp ojha,null,Left-hand bat,Slow left-arm orthodox,India,Right-Handed
+131,132,sp goswami,null,Left-hand bat,N/A,India,Right-Handed
+132,133,sr tendulkar,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+133,134,u kaul,null,Left-hand bat,N/A,India,Right-Handed
+134,135,tm dilshan,null,Right-hand bat,Right-arm offbreak,Sri Lanka,Right-Handed
+135,136,a mishra,null,Right-hand bat,Legbreak,India,Right-Handed
+136,137,ad mascarenhas,null,Right-hand bat,Right-arm fast-medium,England,Right-Handed
+137,138,nk patel,null,Left-hand bat,N/A,India,Right-Handed
+138,139,la pomersbach,null,Left-hand bat,Right-arm offbreak,Australia,Right-Handed
+139,140,iqbal abdulla,null,Left-hand bat,Slow left-arm orthodox,India,Right-Handed
+140,141,younis khan,null,Right-hand bat,Right-arm medium,Pakistan,Right-Handed
+141,142,pm sarvesh kumar,null,Right-hand bat,Right-arm medium,India,Right-Handed
+142,143,dp vijaykumar,null,Right-hand bat,Right-arm medium,India,Right-Handed
+143,144,shoaib akhtar,null,Right-hand bat,Right-arm fast,Pakistan,Right-Handed
+144,145,abdur razzak,null,Left-hand bat,Slow left-arm orthodox,Bangladesh,Right-Handed
+145,146,h das,null,Right-hand bat,N/A,India,Right-Handed
+146,147,dr smith,null,Right-hand bat,Right-arm medium,West Indies,Right-Handed
+147,148,sd chitnis,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+148,149,crd fernando,null,Right-hand bat,Right-arm fast-medium,Sri Lanka,Right-Handed
+149,150,vs yeligati,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+150,151,l balaji,null,Right-hand bat,Right-arm medium-fast,India,Right-Handed
+151,152,a mukund,null,Left-hand bat,Legbreak googly,India,Right-Handed
+152,153,rr powar,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+153,154,jp duminy,null,Left-hand bat,Right-arm offbreak,South Africa,Right-Handed
+154,155,a flintoff,null,Right-hand bat,Right-arm fast-medium,England,Right-Handed
+155,156,t thushara,null,Left-hand bat,Left-arm fast-medium,Sri Lanka,Right-Handed
+156,157,jd ryder,null,Left-hand bat,Right-arm medium,New Zealand,Right-Handed
+157,158,kp pietersen,null,Right-hand bat,Right-arm offbreak,South Africa,Right-Handed
+158,159,t henderson,null,Right-hand bat,Right-arm fast-medium,South Africa,Right-Handed
+159,160,kamran khan,null,Left-hand bat,Left-arm medium-fast,India,Right-Handed
+160,161,rs bopara,null,Right-hand bat,Right-arm medium,England,Right-Handed
+161,162,ch gayle,null,Left-hand bat,Right-arm offbreak,West Indies,Right-Handed
+162,163,mc henriques,null,Right-hand bat,Right-arm fast-medium,Australia,Right-Handed
+163,164,r bishnoi,null,Right-hand bat,Right-arm medium-fast,India,Right-Handed
+164,165,fh edwards,null,Right-hand bat,Right-arm fast,West Indies,Right-Handed
+165,166,kv sharma,null,Left-hand bat,Legbreak googly,India,Right-Handed
+166,167,pc valthaty,null,Right-hand bat,Right-arm medium,India,Right-Handed
+167,168,rj quiney,null,Left-hand bat,Right-arm medium,Australia,Right-Handed
+168,169,as raut,null,Right-hand bat,Legbreak googly,India,Right-Handed
+169,170,yashpal singh,null,Right-hand bat,Right-arm medium,India,Right-Handed
+170,171,m manhas,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+171,172,aa bilakhia,null,Right-hand bat,Right-arm medium,India,Right-Handed
+172,173,an ghosh,null,Right-hand bat,Right-arm medium,India,Right-Handed
+173,174,baw mendis,null,Right-hand bat,Right-arm offbreak,Sri Lanka,Right-Handed
+174,175,dl vettori,null,Left-hand bat,Slow left-arm orthodox,New Zealand,Right-Handed
+175,176,mn van wyk,null,Right-hand bat,Slow left-arm orthodox,South Africa,Right-Handed
+176,177,re van der merwe,null,Right-hand bat,Slow left-arm orthodox,South Africa,Right-Handed
+177,178,tl suman,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+178,179,shoaib ahmed,null,Right-hand bat,Right-arm fast-medium,Pakistan,Right-Handed
+179,180,gr napier,null,Right-hand bat,Right-arm medium,England,Right-Handed
+180,181,kp appanna,null,Right-hand bat,Slow left-arm orthodox,India,Right-Handed
+181,182,la carseldine,null,Left-hand bat,Left-arm medium,Australia,Right-Handed
+182,183,nv ojha,null,Right-hand bat,N/A,India,Right-Handed
+183,184,sm harwood,null,Right-hand bat,Right-arm fast-medium,Australia,Right-Handed
+184,185,m vijay,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+185,186,sb jakati,null,Left-hand bat,Slow left-arm orthodox,India,Right-Handed
+186,187,da warner,null,Left-hand bat,Legbreak,Australia,Right-Handed
+187,188,rj harris,null,Right-hand bat,Right-arm fast,Australia,Right-Handed
+188,189,d du preez,null,Right-hand bat,Right-arm fast-medium,South Africa,Right-Handed
+189,190,m morkel,null,Left-hand bat,Right-arm fast,South Africa,Right-Handed
+190,191,ad mathews,null,Right-hand bat,Right-arm fast-medium,Sri Lanka,Right-Handed
+191,192,j botha,null,Right-hand bat,Right-arm offbreak,South Africa,Right-Handed
+192,193,c nanda,null,Right-hand bat,Legbreak,India,Right-Handed
+193,194,sl malinga,null,Right-hand bat,Right-arm fast,Sri Lanka,Right-Handed
+194,195,mashrafe mortaza,null,Right-hand bat,Right-arm fast-medium,Bangladesh,Right-Handed
+195,196,a singh,null,Right-hand bat,Right-arm medium-fast,India,Right-Handed
+196,197,gj bailey,null,Right-hand bat,Right-arm medium,Australia,Right-Handed
+197,198,ab mcdonald,null,Right-hand bat,Right-arm fast-medium,Australia,Right-Handed
+198,199,y nagar,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+199,200,ss shaikh,null,Right-hand bat,Right-arm medium,India,Right-Handed
+200,201,r ashwin,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+201,202,mohammad ashraful,null,Right-hand bat,Right-arm offbreak,Bangladesh,Right-Handed
+202,203,ca pujara,null,Right-hand bat,Legbreak,India,Right-Handed
+203,204,oa shah,null,Right-hand bat,Right-arm offbreak,England,Right-Handed
+204,205,anirudh singh,null,Left-hand bat,Right-arm medium,India,Right-Handed
+205,206,jaskaran singh,null,Right-hand bat,Right-arm medium,India,Right-Handed
+206,207,ap tare,null,Right-hand bat,N/A,India,Right-Handed
+207,208,at rayudu,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+208,209,r sathish,null,Right-hand bat,Right-arm medium,India,Right-Handed
+209,210,r mclaren,null,Left-hand bat,Right-arm medium-fast,South Africa,Right-Handed
+210,211,aa jhunjhunwala,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+211,212,p dogra,null,Right-hand bat,Legbreak,India,Right-Handed
+212,213,a uniyal,null,Left-hand bat,Left-arm medium,India,Right-Handed
+213,214,ms bisla,null,Right-hand bat,N/A,India,Right-Handed
+214,215,ya abdulla,null,Left-hand bat,Left-arm fast-medium,India,Right-Handed
+215,216,ejg morgan,null,Left-hand bat,Right-arm medium,England,Right-Handed
+216,217,jm kemp,null,Right-hand bat,Right-arm fast-medium,South Africa,Right-Handed
+217,218,s tyagi,null,Right-hand bat,Right-arm medium,India,Right-Handed
+218,219,rs gavaskar,null,Left-hand bat,Slow left-arm orthodox,India,Right-Handed
+219,220,se bond,null,Right-hand bat,Right-arm fast,New Zealand,Right-Handed
+220,221,ka pollard,null,Right-hand bat,Right-arm medium-fast,West Indies,Right-Handed
+221,222,s ladda,null,Right-hand bat,Legbreak,India,Right-Handed
+222,223,dp nannes,null,Right-hand bat,Left-arm fast,Australia,Right-Handed
+223,224,mj lumb,null,Left-hand bat,Right-arm medium,England,Right-Handed
+224,225,dr martyn,null,Right-hand bat,Right-arm medium,Australia,Right-Handed
+225,226,s narwal,null,Left-hand bat,Right-arm medium,India,Right-Handed
+226,227,ab barath,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+227,228,bipul sharma,null,Left-hand bat,Slow left-arm orthodox,India,Right-Handed
+228,229,fy fazal,null,Left-hand bat,Right-arm medium,India,Right-Handed
+229,230,ac voges,null,Right-hand bat,Slow left-arm orthodox,Australia,Right-Handed
+230,231,md mishra,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+231,232,ut yadav,null,Right-hand bat,Right-arm fast-medium,India,Right-Handed
+232,233,j theron,null,Right-hand bat,Right-arm medium-fast,South Africa,Right-Handed
+233,234,sj srivastava,null,Right-hand bat,Left-arm fast-medium,India,Right-Handed
+234,235,r sharma,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+235,236,mandeep singh,null,Right-hand bat,Right-arm medium,India,Right-Handed
+236,237,km jadhav,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+237,238,sw tait,null,Right-hand bat,Right-arm fast,Australia,Right-Handed
+238,239,kb arun karthik,null,Right-hand bat,Legbreak googly,India,Right-Handed
+239,240,kaj roach,null,Right-hand bat,Right-arm fast,West Indies,Right-Handed
+240,241,pd collingwood,null,Right-hand bat,Right-arm medium,England,Right-Handed
+241,242,ck langeveldt,null,Right-hand bat,Right-arm fast-medium,England,Right-Handed
+242,243,vs malik,null,Right-hand bat,Right-arm medium,India,Right-Handed
+243,244,a mithun,null,Right-hand bat,Right-arm medium,India,Right-Handed
+244,245,ap dole,null,Right-hand bat,Right-arm medium-fast,India,Right-Handed
+245,246,an ahmed,null,Right-hand bat,Right-arm medium-fast,India,Right-Handed
+246,247,rs sodhi,null,Right-hand bat,Right-arm medium,India,Right-Handed
+247,248,de bollinger,null,Left-hand bat,Left-arm fast-medium,Australia,Right-Handed
+248,249,s sriram,null,Left-hand bat,Slow left-arm orthodox,India,Right-Handed
+249,250,b sumanth,null,Right-hand bat,Right-arm medium-fast,India,Right-Handed
+250,251,c madan,null,Right-hand bat,N/A,India,Right-Handed
+251,252,ag paunikar,null,Right-hand bat,N/A,India,Right-Handed
+252,253,mr marsh,null,Right-hand bat,Right-arm medium,Australia,Right-Handed
+253,254,aj finch,null,Right-hand bat,Slow left-arm orthodox,Australia,Right-Handed
+254,255,str binny,null,Right-hand bat,Right-arm medium,India,Right-Handed
+255,256,harmeet singh,null,Left-hand bat,Slow left-arm orthodox,India,Right-Handed
+256,257,ir jaggi,null,Right-hand bat,Legbreak googly,India,Right-Handed
+257,258,dt christian,null,Right-hand bat,Right-arm fast-medium,Australia,Right-Handed
+258,259,rv gomez,null,Right-hand bat,Right-arm medium,India,Right-Handed
+259,260,ma agarwal,null,Right-hand bat,N/A,India,Right-Handed
+260,261,auk pathan,null,Right-hand bat,Right-arm medium,India,Right-Handed
+261,262,ubt chand,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+262,263,dj jacobs,null,Right-hand bat,Right-arm medium,South Africa,Right-Handed
+263,264,sunny singh,null,Right-hand bat,Right-arm medium-fast,India,Right-Handed
+264,265,nj rimmington,null,Right-hand bat,Right-arm fast-medium,Australia,Right-Handed
+265,266,al menaria,null,Left-hand bat,Slow left-arm orthodox,India,Right-Handed
+266,267,wd parnell,null,Left-hand bat,Left-arm medium-fast,South Africa,Right-Handed
+267,268,jj van der wath,null,Right-hand bat,Right-arm medium-fast,South Africa,Right-Handed
+268,269,r ninan,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+269,270,s aravind,null,Left-hand bat,Left-arm medium-fast,India,Right-Handed
+270,271,ms wade,null,Left-hand bat,Right-arm medium,Australia,Right-Handed
+271,272,td paine,null,Right-hand bat,Right-arm medium,Australia,Right-Handed
+272,273,sb wagh,null,Left-hand bat,Left-arm medium-fast,India,Right-Handed
+273,274,ac thomas,null,Right-hand bat,Right-arm fast-medium,England,Right-Handed
+274,275,jec franklin,null,Left-hand bat,Left-arm medium,New Zealand,Right-Handed
+275,276,shakib al hasan,null,Left-hand bat,Slow left-arm orthodox,Bangladesh,Right-Handed
+276,277,dh yagnik,null,Left-hand bat,N/A,India,Right-Handed
+277,278,s randiv,null,Right-hand bat,Right-arm offbreak,Sri Lanka,Right-Handed
+278,279,bj haddin,null,Right-hand bat,N/A,Australia,Right-Handed
+279,280,nltc perera,null,Left-hand bat,Right-arm medium-fast,Sri Lanka,Right-Handed
+280,281,nl mccullum,null,Right-hand bat,Right-arm offbreak,New Zealand,Right-Handed
+281,282,je taylor,null,Right-hand bat,Right-arm fast,New Zealand,Right-Handed
+282,283,j syed mohammad,null,Left-hand bat,Slow left-arm orthodox,India,Right-Handed
+283,284,rn ten doeschate,null,Right-hand bat,Right-arm medium-fast,Netherlands,Right-Handed
+284,285,tr birt,null,Left-hand bat,Right-arm medium,Australia,Right-Handed
+285,286,ag murtaza,null,Left-hand bat,Slow left-arm orthodox,India,Right-Handed
+286,287,harpreet singh,null,Left-hand bat,Right-arm medium,India,Right-Handed
+287,288,m klinger,null,Right-hand bat,N/A,Australia,Right-Handed
+288,289,ac blizzard,null,Left-hand bat,Left-arm medium,Australia,Right-Handed
+289,290,i malhotra,null,Right-hand bat,Right-arm medium-fast,India,Right-Handed
+290,291,l ablish,null,Right-hand bat,Right-arm medium-fast,India,Right-Handed
+291,292,ca ingram,null,Left-hand bat,Legbreak,South Africa,Right-Handed
+292,293,s nadeem,null,Right-hand bat,Slow left-arm orthodox,India,Right-Handed
+293,294,p parameswaran,null,Right-hand bat,Left-arm medium,India,Right-Handed
+294,295,cj ferguson,null,Right-hand bat,Right-arm medium,Australia,Right-Handed
+295,296,vr aaron,null,Right-hand bat,Right-arm fast,India,Right-Handed
+296,297,aa chavan,null,Left-hand bat,Slow left-arm orthodox,India,Right-Handed
+297,298,nd doshi,null,Right-hand bat,Slow left-arm orthodox,India,Right-Handed
+298,299,b kumar,null,Right-hand bat,Right-arm medium,India,Right-Handed
+299,300,y gnaneswara rao,null,Right-hand bat,Right-arm medium,India,Right-Handed
+300,301,s rana,null,Right-hand bat,Right-arm medium-fast,India,Right-Handed
+301,302,ba bhatt,null,Left-hand bat,Slow left-arm orthodox,India,Right-Handed
+302,303,f du plessis,null,Right-hand bat,Legbreak,South Africa,Right-Handed
+303,304,re levi,null,Right-hand bat,Right-arm medium,South Africa,Right-Handed
+304,305,gj maxwell,null,Right-hand bat,Right-arm offbreak,Australia,Right-Handed
+305,306,spd smith,null,Right-hand bat,Legbreak googly,India,Right-Handed
+306,307,mn samuels,null,Right-hand bat,Right-arm offbreak,West Indies,Right-Handed
+307,308,sa yadav,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+308,309,kk cooper,null,Right-hand bat,Right-arm medium,West Indies,Right-Handed
+309,310,jp faulkner,null,Right-hand bat,Left-arm fast-medium,Australia,Right-Handed
+310,311,hv patel,null,Right-hand bat,Right-arm medium,India,Right-Handed
+311,312,daj bracewell,null,Right-hand bat,Right-arm fast-medium,New Zealand,Right-Handed
+312,313,dj harris,null,Right-hand bat,Right-arm medium,Australia,Right-Handed
+313,314,ankit sharma,null,Left-hand bat,Slow left-arm orthodox,India,Right-Handed
+314,315,sp narine,null,Left-hand bat,Right-arm offbreak,West Indies,Right-Handed
+315,316,gb hogg,null,Left-hand bat,Slow left-arm chinaman,Australia,Right-Handed
+316,317,rr bhatkal,null,Right-hand bat,Right-arm medium,India,Right-Handed
+317,318,cj mckay,null,Right-hand bat,Right-arm fast-medium,Australia,Right-Handed
+318,319,n saini,null,Right-hand bat,N/A,India,Right-Handed
+319,320,da miller,null,Left-hand bat,Right-arm offbreak,South Africa,Right-Handed
+320,321,azhar mahmood,null,Right-hand bat,Right-arm fast-medium,Pakistan,Right-Handed
+321,322,p negi,null,Left-hand bat,Slow left-arm orthodox,India,Right-Handed
+322,323,rj peterson,null,Left-hand bat,Slow left-arm orthodox,South Africa,Right-Handed
+323,324,kmdn kulasekara,null,Right-hand bat,Right-arm fast-medium,Sri Lanka,Right-Handed
+324,325,a ashish reddy,null,Right-hand bat,Right-arm medium,India,Right-Handed
+325,326,v pratap singh,null,Right-hand bat,Right-arm medium,India,Right-Handed
+326,327,bb samantray,null,Right-hand bat,N/A,India,Right-Handed
+327,328,mj clarke,null,Right-hand bat,Slow left-arm orthodox,Australia,Right-Handed
+328,329,gurkeerat singh,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+329,330,ap majumdar,null,Right-hand bat,Legbreak googly,India,Right-Handed
+330,331,pa reddy,null,Right-hand bat,Legbreak,India,Right-Handed
+331,332,k upadhyay,null,Right-hand bat,Right-arm medium,India,Right-Handed
+332,333,p awana,null,Right-hand bat,Right-arm medium,India,Right-Handed
+333,334,ad russell,null,Right-hand bat,Right-arm fast,West Indies,Right-Handed
+334,335,a chandila,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+335,336,ca lynn,null,Right-hand bat,Slow left-arm orthodox,Australia,Right-Handed
+336,337,sunny gupta,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+337,338,mc juneja,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+338,339,kk nair,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+339,340,gh vihari,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+340,341,mdkj perera,null,Left-hand bat,N/A,Sri Lanka,Right-Handed
+341,342,r shukla,null,Right-hand bat,Right-arm medium,India,Right-Handed
+342,343,b laughlin,null,Right-hand bat,Right-arm fast-medium,Australia,Right-Handed
+343,344,as rajpoot,null,Right-hand bat,Right-arm medium,India,Right-Handed
+344,345,m vohra,null,Right-hand bat,Right-arm medium,India,Right-Handed
+345,346,jd unadkat,null,Right-hand bat,Left-arm medium,India,Right-Handed
+346,347,mohammed shami,null,Right-hand bat,Right-arm fast-medium,India,Right-Handed
+347,348,bmaj mendis,null,Left-hand bat,Legbreak,Sri Lanka,Right-Handed
+348,349,r rampaul,null,Left-hand bat,Right-arm fast-medium,West Indies,Right-Handed
+349,350,ch morris,null,Right-hand bat,Right-arm fast-medium,South Africa,Right-Handed
+350,351,sv samson,null,Right-hand bat,N/A,India,Right-Handed
+351,352,smsm senanayake,null,Right-hand bat,Right-arm offbreak,Sri Lanka,Right-Handed
+352,353,bj rohrer,null,Left-hand bat,N/A,Australia,Right-Handed
+353,354,kl rahul,null,Right-hand bat,N/A,India,Right-Handed
+354,355,q de kock,null,Left-hand bat,N/A,South Africa,Right-Handed
+355,356,r dhawan,null,Right-hand bat,Right-arm medium-fast,India,Right-Handed
+356,357,mg johnson,null,Left-hand bat,Left-arm fast,Australia,Right-Handed
+357,358,lj wright,null,Right-hand bat,Right-arm medium-fast,England,Right-Handed
+358,359,ic pandey,null,Right-hand bat,Right-arm medium,India,Right-Handed
+359,360,cm gautam,null,Right-hand bat,N/A,India,Right-Handed
+360,361,x thalaivan sargunam,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+361,362,djg sammy,null,Right-hand bat,Right-arm medium-fast,West Indies,Right-Handed
+362,363,kw richardson,null,Right-hand bat,Right-arm fast-medium,Australia,Right-Handed
+363,364,mm sharma,null,Right-hand bat,Right-arm medium,India,Right-Handed
+364,365,ua birla,null,Right-hand bat,Right-arm medium,India,Right-Handed
+365,366,parvez rasool,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+366,367,sandeep sharma,null,Right-hand bat,Right-arm medium,India,Right-Handed
+367,368,s kaul,null,Right-hand bat,Right-arm medium,India,Right-Handed
+368,369,sachin baby,null,Left-hand bat,Right-arm offbreak,India,Right-Handed
+369,370,pv tambe,null,Right-hand bat,Legbreak,India,Right-Handed
+370,371,nm coulternile,null,Right-hand bat,Right-arm fast,Australia,Right-Handed
+371,372,cj anderson,null,Left-hand bat,Left-arm medium-fast,New Zealand,Right-Handed
+372,373,nj maddinson,null,Left-hand bat,Slow left-arm orthodox,Australia,Right-Handed
+373,374,ar patel,null,Left-hand bat,Slow left-arm orthodox,India,Right-Handed
+374,375,jj bumrah,null,Right-hand bat,Right-arm medium,India,Right-Handed
+375,376,jds neesham,null,Left-hand bat,Right-arm medium,New Zealand,Right-Handed
+376,377,tg southee,null,Right-hand bat,Right-arm medium-fast,New Zealand,Right-Handed
+377,378,ma starc,null,Left-hand bat,Left-arm fast,Australia,Right-Handed
+378,379,br dunk,null,Left-hand bat,N/A,Australia,Right-Handed
+379,380,rr rossouw,null,Left-hand bat,Right-arm offbreak,South Africa,Right-Handed
+380,381,shivam sharma,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+381,382,ys chahal,null,Right-hand bat,Legbreak googly,India,Right-Handed
+382,383,lmp simmons,null,Right-hand bat,Right-arm medium-fast,West Indies,Right-Handed
+383,384,vh zol,null,Left-hand bat,Right-arm offbreak,India,Right-Handed
+384,385,bcj cutting,null,Right-hand bat,Right-arm fast-medium,Australia,Right-Handed
+385,386,imran tahir,null,Right-hand bat,Legbreak googly,India,Right-Handed
+386,387,be hendricks,null,Left-hand bat,Left-arm fast-medium,South Africa,Right-Handed
+387,388,s gopal,null,Right-hand bat,Legbreak,India,Right-Handed
+388,389,m de lange,null,Right-hand bat,Right-arm fast,South Africa,Right-Handed
+389,390,r tewatia,null,Left-hand bat,Legbreak,India,Right-Handed
+390,391,jo holder,null,Right-hand bat,Right-arm medium-fast,West Indies,Right-Handed
+391,392,karanveer singh,null,Right-hand bat,Legbreak googly,India,Right-Handed
+392,393,ss iyer,null,Right-hand bat,Legbreak googly,India,Right-Handed
+393,394,dj hooda,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+394,395,anureet singh,null,Right-hand bat,Right-arm medium,India,Right-Handed
+395,396,ks williamson,null,Right-hand bat,Right-arm offbreak,New Zealand,Right-Handed
+396,397,sa abbott,null,Right-hand bat,Right-arm fast-medium,New Zealand,Right-Handed
+397,398,j suchith,null,Left-hand bat,Slow left-arm orthodox,India,Right-Handed
+398,399,rg more,null,Right-hand bat,Right-arm medium,India,Right-Handed
+399,400,hh pandya,null,Right-hand bat,Right-arm medium-fast,India,Right-Handed
+400,401,d wiese,null,Right-hand bat,Right-arm medium-fast,South Africa,Right-Handed
+401,402,sn khan,null,Right-hand bat,Legbreak,India,Right-Handed
+402,403,mj mcclenaghan,null,Left-hand bat,Left-arm fast-medium,New Zealand,Right-Handed
+403,404,dj muthuswami,null,Right-hand bat,Right-arm medium,India,Right-Handed
+404,405,pj cummins,null,Right-hand bat,Right-arm fast,Australia,Right-Handed
+405,406,sn thakur,null,Right-hand bat,Right-arm medium,India,Right-Handed
+406,407,jc buttler,null,Right-hand bat,N/A,England,Right-Handed
+407,408,cr brathwaite,null,Right-hand bat,Right-arm fast-medium,West Indies,Right-Handed
+408,409,mp stoinis,null,Right-hand bat,Right-arm medium,Australia,Right-Handed
+409,410,ishan kishan,null,Left-hand bat,N/A,India,Right-Handed
+410,411,c munro,null,Left-hand bat,Right-arm medium-fast,New Zealand,Right-Handed
+411,412,p sahu,null,Right-hand bat,Legbreak googly,India,Right-Handed
+412,413,kh pandya,null,Left-hand bat,Slow left-arm orthodox,India,Right-Handed
+413,414,ad nath,null,Right-hand bat,Right-arm medium-fast,India,Right-Handed
+414,415,mj guptill,null,Right-hand bat,Right-arm offbreak,New Zealand,Right-Handed
+415,416,kj abbott,null,Right-hand bat,Right-arm fast-medium,South Africa,Right-Handed
+416,417,tm head,null,Left-hand bat,Right-arm offbreak,Australia,Right-Handed
+417,418,m ashwin,null,Right-hand bat,Legbreak googly,India,Right-Handed
+418,419,ns naik,null,Right-hand bat,N/A,India,Right-Handed
+419,420,rr pant,null,Left-hand bat,N/A,India,Right-Handed
+420,421,sw billings,null,Right-hand bat,N/A,England,Right-Handed
+421,422,kc cariappa,null,Right-hand bat,Legbreak,India,Right-Handed
+422,423,psp handscomb,null,Right-hand bat,N/A,Australia,Right-Handed
+423,424,swapnil singh,null,Right-hand bat,Slow left-arm orthodox,India,Right-Handed
+424,425,j yadav,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+425,426,ut khawaja,null,Left-hand bat,Right-arm medium,Australia,Right-Handed
+426,427,hm amla,null,Right-hand bat,Right-arm offbreak,South Africa,Right-Handed
+427,428,f behardien,null,Right-hand bat,Right-arm fast-medium,South Africa,Right-Handed
+428,429,bb sran,null,Left-hand bat,Left-arm medium,India,Right-Handed
+429,430,a zampa,null,Right-hand bat,Legbreak googly,Australia,Right-Handed
+430,431,n rana,null,Left-hand bat,Right-arm offbreak,India,Right-Handed
+431,432,s kaushik,null,Right-hand bat,Slow left-arm chinaman,India,Right-Handed
+432,433,er dwivedi,null,Right-hand bat,N/A,India,Right-Handed
+433,434,cj jordan,null,Right-hand bat,Right-arm fast-medium,England,Right-Handed
+434,435,p amarnath,null,Right-hand bat,Right-arm medium,India,Right-Handed
+435,436,b geeves,null,Right-hand bat,Right-arm fast-medium,Australia,Right-Handed
+436,437,gagandeep singh,null,Right-hand bat,Right-arm medium-fast,India,Right-Handed
+437,438,a nel,null,Right-hand bat,Right-arm fast-medium,South Africa,Right-Handed
+438,439,am salvi,null,Right-hand bat,Right-arm medium,India,Right-Handed
+439,440,rr bose,null,Right-hand bat,Right-arm fast-medium,India,Right-Handed
+440,441,ss sarkar,null,Right-hand bat,Right-arm medium,India,Right-Handed
+441,442,ra shaikh,null,Left-hand bat,Left-arm medium,India,Right-Handed
+442,443,c ganapathy,null,Right-hand bat,Right-arm medium,India,Right-Handed
+443,444,mb parmar,null,Right-hand bat,Right-arm offbreak,India,Right-Handed
+444,445,aa kazi,null,Left-hand bat,Slow left-arm orthodox,India,Right-Handed
+445,446,anand rajan,null,Right-hand bat,Right-arm medium,India,Right-Handed
+446,447,p prasanth,null,Left-hand bat,Slow left-arm orthodox,India,Right-Handed
+447,448,ss mundhe,null,Right-hand bat,Right-arm medium,India,Right-Handed
+448,449,rw price,null,Right-hand bat,Slow left-arm orthodox,Zimbabwea,Right-Handed
+449,450,tp sudhindra,null,Left-hand bat,Right-arm fast,India,Right-Handed
+450,451,bw hilfenhaus,null,Right-hand bat,Right-arm fast-medium,Australia,Right-Handed
+451,452,s badree,null,Right-hand bat,Legbreak,West Indies,Right-Handed
+452,453,p suyal,null,Right-hand bat,Left-arm medium,India,Right-Handed
+453,454,mg neser,null,Right-hand bat,Right-arm medium,Australia,Right-Handed
+454,455,v shankar,null,Right-hand bat,Right-arm medium,India,Right-Handed
+455,456,k santokie,null,Left-hand bat,Left-arm medium,West Indies,Right-Handed
+456,457,jw hastings,null,Right-hand bat,Right-arm fast-medium,Australia,Right-Handed
+457,458,ta boult,null,Right-hand bat,Left-arm fast-medium,New Zealand,Right-Handed
+458,459,gs sandhu,null,Left-hand bat,Right-arm fast-medium,Australia,Right-Handed
+459,460,mustafizur rahman,null,Left-hand bat,Left-arm fast-medium,Bangladesh,Right-Handed
+460,461,af milne,null,Right-hand bat,Right-arm fast,New Zealand,Right-Handed
+461,462,kuldeep yadav,null,Left-hand bat,Slow left-arm chinaman,India,Right-Handed
+462,463,t shamsi,null,Right-hand bat,Slow left-arm chinaman,South Africa,Right-Handed
+463,464,sm boland,null,Right-hand bat,Right-arm fast-medium,Australia,Right-Handed
+464,465,dl chahar,null,Right-hand bat,Right-arm medium,India,Right-Handed
+465,466,p dharmani,null,Right-hand bat,N/A,India,Right-Handed
+466,467,rv pawar,null,Left-hand bat,Slow left-arm orthodox,India,Right-Handed
+467,468,kh devdhar,null,Right-hand bat,N/A,India,Right-Handed
+468,469,t mishra,null,Right-hand bat,Right-arm fast-medium,India,Right-Handed
+469,470,a choudhary,null,Right-hand bat,Left-arm medium,India,Right-Handed
+470,471,aj tye,null,Right-handed,Right-arm medium fast,Australia,Right-Handed
+471,472,ankit soni,null,�Right-hand bat,�Legbreak,India,Right-Handed
+472,473,ar bawne,null,�Right-hand bat,Right-arm offbreak,India,Right-Handed
+473,474,avesh khan,null,Right-hand bat,Right-arm medium-fast,India,Right-Handed
+474,475,b stanlake,null,Left-hand bat,Right-arm fast,Australia,Right-Handed
+475,476,ba stokes,null,Left-hand bat,Right-arm fast-medium,England,Right-Handed
+476,477,basil thampi,null,Right-hand bat,�Right-arm fast-medium,India,Right-Handed
+477,478,c de grandhomme,null,Right-hand bat,Right-arm fast-medium,New Zealand,Right-Handed
+478,479,cr woakes,null,�Right-hand bat,Right-arm fast-medium,England,Right-Handed
+479,480,dm bravo,null,�Left-hand bat,Right-arm medium-fast,West Indies,Right-Handed
+480,481,jj roy,null,�Right-hand bat,NULL,England,Right-Handed
+481,482,k rabada,null,�Left-hand bat,Right-arm fast,South Africa,Right-Handed
+482,483,lh ferguson,null,Right-hand bat,Right-arm fast,New Zealand,Right-Handed
+483,484,mj henry,null,�Right-hand bat,Right-arm fast-medium,New Zealand,Right-Handed
+484,485,mohammad nabi,null,�Right-hand bat,Right-arm offbreak,Afghanistan,Right-Handed
+485,486,mohammed siraj,null,Right-hand bat,�Right-arm medium-fast,India,Right-Handed
+486,487,nb singh,null,Right-hand bat,Right-arm medium,India,Right-Handed
+487,488,ra tripathi,null,�Right-hand bat,Right-arm medium,India,Right-Handed
+488,489,rashid khan,null,Right-hand bat,Legbreak googly,Afghanistan,Right-Handed
+489,490,rd chahar,null,Right-hand bat,Legbreak googly,India,Right-Handed
+490,491,sp jackson,null,Right-hand bat,NULL,India,Right-Handed
+491,492,ss agarwal,null,Right-hand bat,Legbreak googly,India,Right-Handed
+492,493,t natarajan,null,Left-hand bat,Left-arm medium,India,Right-Handed
+493,494,tejas baroka,null,Right-hand bat,Legbreak googly,India,Right-Handed
+494,495,ts mills,null,Right-hand bat,�Left-arm fast,England,Right-Handed
+495,496,vishnu vinod,null,Right-hand bat,NULL,India,Right-Handed
+496,497,washington sundar,null,�Left-hand bat,�Right-arm offbreak,India,Right-Handed
