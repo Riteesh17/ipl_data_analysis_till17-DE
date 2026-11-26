@@ -6,6 +6,13 @@ This repository contains an IPL data engineering and analytics project built aro
 
 The project appears to organize raw IPL source data, processed outputs, Databricks assets, and supporting documentation/resources for analysis and reporting.
 
+## PowerBI Report Pages:
+<img width="1917" height="1020" alt="image" src="https://github.com/user-attachments/assets/df333b28-a96c-44a8-aa9b-b5e7a501c318" />
+<img width="1917" height="1026" alt="image" src="https://github.com/user-attachments/assets/68c74db8-99ed-4c62-a38c-5b5dfe9a2a53" />
+<img width="1917" height="1022" alt="image" src="https://github.com/user-attachments/assets/a68c90d8-e8c2-47a6-b286-2db084faa07c" />
+<img width="1917" height="1025" alt="image" src="https://github.com/user-attachments/assets/c1e0e612-6f6a-418b-a242-ffee0c31d22b" />
+<img width="1917" height="1077" alt="image" src="https://github.com/user-attachments/assets/e97ec4ee-914a-49e2-8a92-d620f4778da7" />
+
 ## Repository structure
 
 - `inputfiles/` - Source datasets used for the project
@@ -54,4 +61,5 @@ Based on the repository contents, the workflow likely follows this flow:
   - pipeline architecture
   - screenshots
   - Power BI usage steps
+  
 
